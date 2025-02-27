@@ -69,5 +69,6 @@
     "window.zoomLevel": 1,
     "json.schemas": [
     
-    ]
+    ],
+        "editor.fontSize": 16,
 }
